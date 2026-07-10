@@ -7,15 +7,15 @@ const LoveLetter = () => {
   // TODO: Update with your actual letter content
   const letterContent = `My Dearest Love,
 
-As we step into this new year together, I want you to know that every moment we've shared has been a treasure I hold close to my heart.
+Happy Birthday to the most incredible person in my life! Today is a celebration of YOU — the one who makes my world brighter just by being in it.
 
-Distance has only made my love for you grow stronger. Every morning I wake up thinking of you, and every night I fall asleep dreaming of the day we'll be together again.
+Every moment we've shared has been a treasure I hold close to my heart. Distance has only made my love for you grow stronger. Every morning I wake up thinking of you, and every night I fall asleep dreaming of the day we'll be together again.
 
 You are my sunshine on cloudy days, my calm in the storm, and my reason to smile even when things get tough. The way you laugh, the way you care, the way you love – everything about you is perfect to me.
 
-I promise to love you more with each passing day, to be there for you through thick and thin, and to make every moment we share count.
+On this special day, I want you to know that you deserve all the happiness in the world. I promise to love you more with each passing day, to be there for you through thick and thin, and to make every moment we share count.
 
-Here's to another year of love, laughter, and growing together. I can't wait to hold you in my arms again.
+Here's to celebrating you today and always. I can't wait to hold you in my arms again and make up for every birthday moment spent apart.
 
 Forever and always yours,`;
 

@@ -14,9 +14,9 @@ export default {
     },
     extend: {
       fontFamily: {
+        display: ['"Playfair Display"', 'serif'],
+        body: ['"Plus Jakarta Sans"', 'sans-serif'],
         script: ['"Dancing Script"', 'cursive'],
-        elegant: ['"Cormorant Garamond"', 'serif'],
-        body: ['Outfit', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -52,14 +52,14 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        burgundy: "hsl(var(--burgundy))",
-        rose: "hsl(var(--rose))",
-        blush: "hsl(var(--blush))",
-        cream: "hsl(var(--cream))",
-        gold: "hsl(var(--gold))",
-        champagne: "hsl(var(--champagne))",
-        "deep-purple": "hsl(var(--deep-purple))",
-        midnight: "hsl(var(--midnight))",
+        cosmos: "hsl(var(--cosmos))",
+        nebula: "hsl(var(--nebula))",
+        stardust: "hsl(var(--stardust))",
+        aurora: "hsl(var(--aurora))",
+        solar: "hsl(var(--solar))",
+        twilight: "hsl(var(--twilight))",
+        "deep-space": "hsl(var(--deep-space))",
+        starlight: "hsl(var(--starlight))",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -87,26 +87,35 @@ export default {
           "0%": { opacity: "0", transform: "scale(0.9)" },
           "100%": { opacity: "1", transform: "scale(1)" },
         },
-        "slide-in-left": {
-          "0%": { opacity: "0", transform: "translateX(-50px)" },
-          "100%": { opacity: "1", transform: "translateX(0)" },
+        "orbit": {
+          "0%": { transform: "rotate(0deg) translateX(120px) rotate(0deg)" },
+          "100%": { transform: "rotate(360deg) translateX(120px) rotate(-360deg)" },
         },
-        "slide-in-right": {
-          "0%": { opacity: "0", transform: "translateX(50px)" },
-          "100%": { opacity: "1", transform: "translateX(0)" },
+        "orbit-reverse": {
+          "0%": { transform: "rotate(0deg) translateX(80px) rotate(0deg)" },
+          "100%": { transform: "rotate(-360deg) translateX(80px) rotate(360deg)" },
         },
-        "bounce-gentle": {
+        "pulse-glow": {
+          "0%, 100%": { boxShadow: "0 0 20px hsl(var(--nebula) / 0.3)" },
+          "50%": { boxShadow: "0 0 50px hsl(var(--nebula) / 0.6), 0 0 100px hsl(var(--nebula) / 0.2)" },
+        },
+        "star-drift": {
+          "0%": { transform: "translateY(100vh) scale(0)", opacity: "0" },
+          "10%": { opacity: "1" },
+          "90%": { opacity: "1" },
+          "100%": { transform: "translateY(-10vh) scale(1)", opacity: "0" },
+        },
+        "shimmer-text": {
+          "0%": { backgroundPosition: "-200% center" },
+          "100%": { backgroundPosition: "200% center" },
+        },
+        "float": {
           "0%, 100%": { transform: "translateY(0)" },
-          "50%": { transform: "translateY(-10px)" },
+          "50%": { transform: "translateY(-15px)" },
         },
-        "wiggle": {
-          "0%, 100%": { transform: "rotate(-3deg)" },
-          "50%": { transform: "rotate(3deg)" },
-        },
-        "number-flip": {
-          "0%": { transform: "rotateX(0deg)", opacity: "1" },
-          "50%": { transform: "rotateX(90deg)", opacity: "0" },
-          "100%": { transform: "rotateX(0deg)", opacity: "1" },
+        "twinkle": {
+          "0%, 100%": { opacity: "0.2", transform: "scale(0.8)" },
+          "50%": { opacity: "1", transform: "scale(1.3)" },
         },
       },
       animation: {
@@ -115,11 +124,13 @@ export default {
         "fade-in": "fade-in 0.6s ease-out forwards",
         "fade-in-up": "fade-in-up 0.8s ease-out forwards",
         "scale-in": "scale-in 0.5s ease-out forwards",
-        "slide-in-left": "slide-in-left 0.6s ease-out forwards",
-        "slide-in-right": "slide-in-right 0.6s ease-out forwards",
-        "bounce-gentle": "bounce-gentle 2s ease-in-out infinite",
-        "wiggle": "wiggle 0.5s ease-in-out infinite",
-        "number-flip": "number-flip 0.5s ease-in-out",
+        "orbit": "orbit 20s linear infinite",
+        "orbit-reverse": "orbit-reverse 15s linear infinite",
+        "pulse-glow": "pulse-glow 3s ease-in-out infinite",
+        "star-drift": "star-drift 15s linear infinite",
+        "shimmer-text": "shimmer-text 4s linear infinite",
+        "float": "float 6s ease-in-out infinite",
+        "twinkle": "twinkle 4s ease-in-out infinite",
       },
     },
   },

@@ -67,7 +67,7 @@ const SpinWheel = () => {
           className="mb-4"
         >
           <span className="text-sm tracking-[0.3em] uppercase text-muted-foreground font-body font-light">
-            Try Your Luck
+            Birthday Treats
           </span>
         </motion.div>
 
@@ -78,7 +78,7 @@ const SpinWheel = () => {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="heading-elegant text-gradient mb-4"
         >
-          Spin & Win My Love
+          Spin Your Birthday Gift
         </motion.h2>
         <motion.p
           initial={{ opacity: 0 }}
@@ -87,7 +87,7 @@ const SpinWheel = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="subheading mb-12"
         >
-          What's your prize today?
+          What birthday treat awaits you? 🎁
         </motion.p>
 
         <motion.div

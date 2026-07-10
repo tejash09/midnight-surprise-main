@@ -38,7 +38,7 @@ const Footer = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="font-elegant text-3xl md:text-4xl text-gradient mb-4 italic"
         >
-          Made with all my love for You
+          Made with all my love, Happy Birthday!
         </motion.p>
 
         <motion.p
@@ -48,7 +48,7 @@ const Footer = () => {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-muted-foreground text-lg font-body font-light"
         >
-          Here's to forever together — 2026 and beyond
+          Here's to celebrating you today and every day 🎂
         </motion.p>
 
         {/* Sparkle animation */}
@@ -79,7 +79,7 @@ const Footer = () => {
           transition={{ duration: 0.6, delay: 0.6 }}
           className="text-muted-foreground/40 text-sm mt-14 font-body tracking-wider"
         >
-          With love, now and forever
+          Happy Birthday, with love, now and forever 💕
         </motion.p>
       </div>
     </footer>

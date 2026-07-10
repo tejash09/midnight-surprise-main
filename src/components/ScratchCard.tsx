@@ -177,7 +177,7 @@ const ScratchCard = () => {
           className="mb-4"
         >
           <span className="text-sm tracking-[0.3em] uppercase text-muted-foreground font-body font-light">
-            A Special Memory
+            A Birthday Memory
           </span>
         </motion.div>
 
@@ -225,7 +225,7 @@ const ScratchCard = () => {
             className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6 z-10"
           >
             <p className="text-xl font-elegant text-white text-center italic">
-              Aren't we cute together? 😍
+              Happy Birthday, gorgeous! 🎂😍
             </p>
           </motion.div>
 

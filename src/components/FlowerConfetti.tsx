@@ -123,7 +123,7 @@ const FlowerConfetti = () => {
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
         >
-          Flowers for My Darling
+          Birthday Flowers for You
         </motion.h2>
         <motion.p 
           className="subheading max-w-md mx-auto"
@@ -132,7 +132,7 @@ const FlowerConfetti = () => {
           viewport={{ once: true }}
           transition={{ delay: 0.4 }}
         >
-          A garden of love, blooming just for you
+          A birthday bouquet, blooming just for you 🎂
         </motion.p>
 
         {/* Floating petals animation */}

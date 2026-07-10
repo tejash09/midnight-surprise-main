@@ -46,7 +46,7 @@ const WhatIMiss = () => {
             What I Miss About You
           </h2>
           <p className="subheading max-w-lg mx-auto">
-            The things I can't wait to experience again when we're together
+            Things I treasure about you on your special day
           </p>
         </motion.div>
 
