@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import confetti from "canvas-confetti";
 
 // ⚠️ DEV MODE: Set to true to bypass the countdown for testing
-const DEV_BYPASS_COUNTDOWN = true;
+const DEV_BYPASS_COUNTDOWN = false;
 
 interface LockScreenProps {
   onUnlock: () => void;
